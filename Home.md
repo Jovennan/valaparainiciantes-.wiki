@@ -1,0 +1,36 @@
+Bem vindo à valaparainiciantes- wiki!
+
+#Tutorial Vala
+
+##Introdução
+
+Advertência: Vala é um projeto em andamento, e suas características poderão sofrer alterações. Vou tentar manter este tutorial como até quando eu puder, mas eu não sou perfeito. Além disso, eu não posso prometer que as técnicas que eu sugiro são necessariamente as melhores na prática, mas mais uma vez eu vou tentar manter-me com esse tipo de coisa.
+
+##O que é Vala?
+
+Vala é uma nova linguagem de programação que permite técnicas de programação modernas para ser usada para escrever aplicações que executam sobre as bibliotecas GNOME de tempo de execução, particularmente GLib e GObject. Esta plataforma tem muito tempo, desde um ambiente de programação muito completo, com características tais como um sistema de tipo dinâmico e gerenciamento de memória assistida. Antes de Vala, as únicas maneiras de programar para a plataforma estava com a API C nativa da máquina, que expõe um monte de detalhes, muitas vezes indesejados, com uma linguagem de alto nível que tem uma máquina virtual de atendimento, tais como Python ou no idioma Mono C#, ou alternativamente, com C++ através de uma biblioteca wrapper.
+
+Vala é diferente de todas as outras técnicas, como ele gera código C que pode ser compilado para ser executado sem apoio extra além das bibliotecas da plataforma GNOME. Isto tem várias conseqüências, mas o mais importante:
+
+Programas escritos em Vala deve ter um desempenho muito semelhantes aos gravados diretamente escritos em C, embora seja mais fácil e mais rápido para escrever e manter.
+Uma aplicação Vala não pode fazer nada que um C equivalente não pode. Entretanto Vala introduz uma série de recursos de linguagem que não estão disponíveis em C, estes são todos mapeados para construções C, embora eles são muitas vezes aqueles que são difíceis ou muito demorado para escrever diretamente.
+Como tal, enquanto Vala é uma linguagem moderna, com todas as características que você esperaria, ele ganha seu poder a partir de uma plataforma já existente, e deve, de certa forma em conformidade com as regras estabelecidas por ele.
+
+##Para quem é este tutorial?
+
+Este tutorial não vai entrar em profundidade sobre as práticas básicas de programação. Ele irá explicar brevemente os princípios de programação orientada a objetos, sempre focando em como Vala aplicado os conceitos. Como tal, será útil se você já tiver experiência de uma variedade de linguagens de programação, embora o conhecimento aprofundado de qualquer uma em particular não é necessário.
+
+Vala compartilha um monte de sintaxe com C#, mas eu vou tentar evitar descrever características em termos de sua semelhança ou diferenças tanto com C# ou Java, com o objetivo de fazer o tutorial mais acessível.
+
+O que será útil é uma compreensão razoável do C. Enquanto isso não é necessário para a compreensão Vala, por si só, é importante perceber que os programas Vala são executados como C, e muitas vezes vai interagir com bibliotecas C. Conhecimento de C certamente fará uma compreensão mais profunda da Vala muito mais fácil de ser atingida.
+##Convenções
+
+O código estará em texto com espaçamento simples, os comandos serão todos prefaciado com um $. Fora isso, tudo o que deveria ser óbvio. Eu tendo a codificar de forma muito explícita, incluindo algumas informações que realmente está implícita. Vou tentar explicar onde algumas coisas podem ser omitidas, mas isso não significa que eu encorajo você a fazer para isso.
+
+
+Em algum momento eu vou adicionar em referências à documentação Vala, mas isso não é realmente possível ainda.
+
+##Um Primeiro Programa
+
+Infelizmente previsível, mas ainda:
+https://github.com/Jovennan/valaparainiciantes-/wiki/_hello.vala#
