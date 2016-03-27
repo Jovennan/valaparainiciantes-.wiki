@@ -33,4 +33,4 @@ Em algum momento eu vou adicionar em referências à documentação Vala, mas is
 ##Um Primeiro Programa
 
 Infelizmente previsível, mas ainda:
-https://github.com/Jovennan/valaparainiciantes-/wiki/_hello.vala#
+https://github.com/Jovennan/valaparainiciantes-/wiki/hello.vala#
