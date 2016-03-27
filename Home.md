@@ -33,4 +33,14 @@ Em algum momento eu vou adicionar em referências à documentação Vala, mas is
 ##Um Primeiro Programa
 
 Infelizmente previsível, mas ainda:
+
 https://github.com/Jovennan/valaparainiciantes-/wiki/hello.vala#
+
+Claro, que é um programa Vala Olá Mundo. Eu espero que você possa reconhecer algumas partes bem o suficiente, mas apenas para ser didático vou passar por isso passo a passo.
+
+    class Demo.HelloWorld : GLib.Object {
+
+Esta linha identifica o início de uma definição de classe. O conceito de classes em Vala é muito semelhante ao de outras linguagens de programação. Uma classe é basicamente um tipo de objeto, dos quais instâncias podem ser criadas, todas com as mesmas propriedades. A implementação dos tipos delas classificados é cuidado pela biblioteca gobject, mas detalhes desta não são importantes para o uso geral.
+
+O que é importante notar é que esta classe esteja especificamente descrito como sendo uma subclasse de _GLib.Object_. Isso ocorre porque Vala permite outros tipos de classe, mas na maioria dos casos, este é o tipo que você deseja. Na verdade, algumas características da linguagem de Vala só são permitidas se sua classe é descendente de GLib's _Objeto_.
+
