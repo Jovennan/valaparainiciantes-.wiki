@@ -42,5 +42,12 @@ Claro, que é um programa Vala Olá Mundo. Eu espero que você possa reconhecer 
 
 Esta linha identifica o início de uma definição de classe. O conceito de classes em Vala é muito semelhante ao de outras linguagens de programação. Uma classe é basicamente um tipo de objeto, dos quais instâncias podem ser criadas, todas com as mesmas propriedades. A implementação dos tipos delas classificados é cuidado pela biblioteca gobject, mas detalhes desta não são importantes para o uso geral.
 
-O que é importante notar é que esta classe esteja especificamente descrito como sendo uma subclasse de _GLib.Object_. Isso ocorre porque Vala permite outros tipos de classe, mas na maioria dos casos, este é o tipo que você deseja. Na verdade, algumas características da linguagem de Vala só são permitidas se sua classe é descendente de GLib's _Objeto_.
+O que é importante notar é que esta classe esteja especificamente descrito como sendo uma subclasse de _GLib.Object_. Isso ocorre porque Vala permite outros tipos de classe, mas na maioria dos casos, este é o tipo que você deseja. Na verdade, algumas características da linguagem de Vala só são permitidas se sua classe é descendente de GLib's _Object_.
 
+Outras partes desta linha mostra namespacing e nomes totalmente qualificados, embora estes serão explicados mais adiante.
+
+    public static int main(string[] args) {
+
+Este é o início de uma definição do método. Um método é uma função relacionada com um tipo de objeto(classe) que pode ser executada sobre um objeto deste tipo(instância). O método _estatic_ significa que o método pode ser chamado sem possuir uma instância específica do tipo. O fato de que este método é chamado de _main_ e tem a assinatura que faz significa que Vala irá reconhecê-lo como ponto de entrada para o programa.
+
+O método _main_ não tem de ser definidas dentro de uma classe. No entanto, se for definida dentro de uma classe deve ser estático. Não importa se é _public_ ou _private_. O tipo de retorno pode ser _int_ ou _void_. Com um tipo de retorno _void_ o programa terminará implicitamente com código de saída 0. O _string[]_(vetor de string) como parâmetro definindo _args_(os argumentos do método) é opcional.
