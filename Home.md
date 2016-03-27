@@ -50,4 +50,21 @@ Outras partes desta linha mostra namespacing e nomes totalmente qualificados, em
 
 Este é o início de uma definição do método. Um método é uma função relacionada com um tipo de objeto(classe) que pode ser executada sobre um objeto deste tipo(instância). O método _estatic_ significa que o método pode ser chamado sem possuir uma instância específica do tipo. O fato de que este método é chamado de _main_ e tem a assinatura que faz significa que Vala irá reconhecê-lo como ponto de entrada para o programa.
 
-O método _main_ não tem de ser definidas dentro de uma classe. No entanto, se for definida dentro de uma classe deve ser estático. Não importa se é _public_ ou _private_. O tipo de retorno pode ser _int_ ou _void_. Com um tipo de retorno _void_ o programa terminará implicitamente com código de saída 0. O _string[]_(vetor de string) como parâmetro definindo _args_(os argumentos do método) é opcional.
+O método _main_ não tem de ser definidas dentro de uma classe. No entanto, se for definida dentro de uma classe deve ser estático. Não importa se é _public_ ou _private_. O tipo de retorno pode ser _int_ ou _void_. Com um tipo de retorno _void_ o programa terminará implicitamente com código de saída 0. O _string[ ]_(vetor de string) como parâmetro definindo _args_(os argumentos do método) é opcional.
+
+    stdout.printf("Hello, World\n");
+
+_stdout_ é um objeto no espaço de nomes _GLib_ que Vala garante que você tenha acesso a sempre que necessário. Esta linha instrui Vala para executar o método chamado _printf_ do objeto _stdout_, com a _string Hello_ como um argumento. Em Vala, esta é sempre a sintaxe que você usa para chamar um método em um objeto, ou para acessar dados de um objeto. \n é a sequência de escape para uma nova linha.
+
+    return 0;
+
+_return_ devolve um valor para o solicitante e termina a execução do método _main_, que também termina a execução do programa. O valor devolvido do método _main_ é então tomado como o código de saída do programa.
+
+As últimas linhas simplesmente acabar com as definições do método e classe.
+
+##Compilando e Executando
+
+    $ valac hello.vala
+    $ ./hello
+
+_valac_ é o compilador Vala, que irá compilar o código Vala em um binário. O binário resultante terá o mesmo nome do arquivo de origem e pode ser executado diretamente na máquina. Você provavelmente pode adivinhar a saída.
